@@ -24,3 +24,7 @@ you can participate in this open source project when it becomes available.
 ### Does Ghidra have a dark theme?
 
 Ghidra provides the ability to invert the colors of its GUI, providing a "darkish" "theme."  Icons and help documents are not affected by the color inversion.  To invert the colors from the Front End GUI, do Edit &rarr; Tool Options... &rarr; Tool, enable "Use Inverted Colors," and restart Ghidra.
+
+### How do I change Ghidra's key bindings?
+
+You can change the key binding of any top level menu or context sensitive menu item (except items in the Code Browser's "Window" menu).  Simply hover on the menu item and hit the F4 key to change the key binding.  Alternatively, you change the key bindings of your current tool via Edit &rarr; Tool Options... &rarr; Key Bindings.
