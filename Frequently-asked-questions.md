@@ -1,3 +1,7 @@
+### How do you pronounce Ghidra?
+
+Gee-druh.  The G sounds like the G in goto, great, good, graph, and GitHub.  The emphasis goes on the first syllable. 
+
 ### When I run Ghidra, all I see is "Java runtime not found..."  How do I get Ghidra to run?
 
 Download and install [OpenJDK 11](https://jdk.java.net/11/) and add its _bin_ directory to your system's PATH.  For detailed instructions on adding Java to your PATH, see the Ghidra Installation Guide.
