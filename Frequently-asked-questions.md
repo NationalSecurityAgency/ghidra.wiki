@@ -20,3 +20,7 @@ Sleigh code released within the initial public release.
 The release can be downloaded from our project homepage at www.ghidra-sre.org.
 Please consider taking a look at our contributor guide to see how
 you can participate in this open source project when it becomes available.
+
+### Does Ghidra have a dark theme?
+
+Ghidra provides the ability to invert the colors of its GUI, providing a "darkish" "theme."  Icons and help documents are not affected by the color inversion.  To invert the colors from the Front End GUI, do Edit &rarr; Tool Options... &rarr; Tool, enable "Use Inverted Colors," and restart Ghidra.
