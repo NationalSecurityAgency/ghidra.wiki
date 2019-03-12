@@ -32,7 +32,7 @@ Ghidra provides the ability to invert the colors of its GUI, providing a "darkis
 
 You can change the key binding of any top level menu or context sensitive menu item (except items in the Code Browser's "Window" menu).  Simply hover on the menu item and hit the F4 key to change the key binding.  Alternatively, you change the key bindings of your current tool via Edit &rarr; Tool Options... &rarr; Key Bindings.
 
-### Auto-analysis is slow or fails completely
+### Why is auto-analysis is slow?  Why does auto-analysis fail completely?
 
 Generally, analysis time is proportional to the size of the binary. Large binaries (~100MB) can take hours, or even days, to analyze.
 
