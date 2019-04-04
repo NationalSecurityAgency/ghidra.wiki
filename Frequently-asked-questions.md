@@ -12,17 +12,7 @@ Ghidra uses an existing Java runtime on the PATH (Java 1.7 or later) to locate a
 
 ### Where is the complete Ghidra source code? ###
 
-This repository is a placeholder for the full open source release.
-Be assured **efforts are under way** to make the software available here.
-We plan to include our build scripts (for Gradle) and a developer's guide.
-We plan also to include the source for the native components, which includes the code for the decompiler.
-In the meantime, enjoy using Ghidra on your SRE efforts.
-Also try out the GhidraDev plugin for Eclipse to develop your
-own scripts and plugins, and perusing the over a million lines of Java and
-Sleigh code released within the initial public release.
-The release can be downloaded from our project homepage at www.ghidra-sre.org.
-Please consider taking a look at our contributor guide to see how
-you can participate in this open source project when it becomes available.
+Right here on [GitHub!](https://github.com/NationalSecurityAgency/ghidra)
 
 ### Does Ghidra have a dark theme?
 
