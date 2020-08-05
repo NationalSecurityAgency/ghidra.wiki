@@ -66,3 +66,11 @@ touch `find . -name '*.sla'`
 ```
 
 from the installation directory.
+
+On Windows, try
+
+```bash
+Get-ChildItem -Recurse -Include *.sla | ForEach-Object { $_.CreationTime = Get-Date; $_.LastWriteTime = Get-Date }
+```
+
+in the PowerShell console.
